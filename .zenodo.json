@@ -1,0 +1,33 @@
+{
+  "title": "Complete 2,791-Cap in PG(10, 3) and Complete 390-Cap in PG(4, 13): New Lower Bounds for m_2(10, 3), m_2(4, 13), and C_4(13)",
+  "upload_type": "software",
+  "description": "Two explicit, exhaustively verified complete caps establishing new lower bounds on Yves Edel's live cap table (Nov. 26, 2026): a complete 2,791-cap in PG(10, 3) (+32 over Canli 2026's 2,759 and +47 over Edel's 2,744, yielding a [2791, 2780, 4]_3 code) and a complete 390-cap in PG(4, 13) (+2 over Edel & Bierbrauer 2001's 388, yielding a [390, 385, 4]_13 code and a 388-cap in AG(4, 13)), together with full exact dual weight distributions, Theorem 8 corollaries, and standalone Python and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "finite geometry",
+    "projective space",
+    "complete cap",
+    "PG(10",
+    "3)",
+    "PG(4",
+    "13)",
+    "linear codes",
+    "orthogonal arrays",
+    "Edel-Bierbrauer"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-largest-caps-m2-wave2/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
